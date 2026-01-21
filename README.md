@@ -1,16 +1,68 @@
-## Hi there 👋
+👋 Hi, I'm Yoann Ferreira
 
-<!--
-**Ferreyo/Ferreyo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Full-Stack Web Developer with a strong focus on software architecture, application security, and scalable system design.
 
-Here are some ideas to get you started:
+I design and build maintainable web applications by applying solid engineering principles, clean architecture, and modern development practices across the full stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Technical Expertise
+⚛️ Frontend
+
+React, Nuxt 3
+
+Tailwind CSS, modern UI composition
+
+State management (Pinia, Redux)
+
+Secure client-side authentication (JWT, OAuth 2.0, cookies, storage)
+
+🧩 Backend
+
+Symfony, Node.js, NestJS
+
+RESTful API design and system modeling
+
+Authentication & authorization (JWT, OAuth 2.0, RBAC)
+
+Business logic structuring and validation
+
+🏗️ Architecture & Engineering
+
+Clean Architecture & separation of concerns
+
+Domain-Driven Design (DDD)
+
+Monoliths, modular architectures, and microservices
+
+Scalability, performance, and maintainability
+
+⚡ Realtime & Integration
+
+Server-Sent Events (SSE)
+
+WebSockets
+
+Event-driven communication
+
+🗄️ Data
+
+MySQL, PostgreSQL, MongoDB
+
+Data modeling and consistency strategies
+
+🚀 What I Deliver
+
+End-to-end web applications
+
+Robust, secure, and scalable systems
+
+Clean and evolutive architectures
+
+Codebases designed for long-term maintainability
+
+📚 Currently
+
+Deepening expertise in React & NestJS
+
+Applying DDD to real-world projects
+
+Refining system design and security practices
